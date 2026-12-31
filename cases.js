@@ -2,7 +2,7 @@
 // CHANGES: [date it happened, case id, what changed, optional label shown instead of "Update"], newest first.
 // LOG: [date, change made to the briefing itself], newest first.
 window.CHECKED="2026-12-31";
-window.STAMP="2026-12-31T13:11";
+window.STAMP="2026-12-31T13:30";
 window.ISSUED="2026-12-30";
 window.CHANGES=[
 ["2026-12-30","maybank-singapore","Authorities say two weaknesses in web banking authentication were exploited, and that the bank has since addressed both."],
@@ -17,6 +17,7 @@ window.CHANGES=[
 ["2026-12-23","shinhan-vietnam","Online banking paused for a second time."]
 ];
 window.LOG=[
+["2026-12-31","Shorter Summary with three key numbers and five questions. Services still stopped or limited are now under Response, and why it matters to leadership is under Questions to ask. Exhibits 1 to 13 were renumbered."],
 ["2026-12-31","Corrected: that Hong Kong brokers installed the required updates on time is now attributed to The Standard, which reported it. It had been attributed to the regulator."],
 ["2026-12-31","Corrected: Maybank Singapore has reimbursed customers, the authorities said on 30 December, so refunds are no longer shown as only promised. The Maybank Indonesia label now says only what the bank said: that the Singapore incident did not affect its systems. Source links for six statements were replaced or added."],
 ["2026-12-31","Every update must now pass an automatic recount, a comparison of repeated figures, a check for outdated facts, and a review for contradictions by AI reviewers who did not write the update."],
