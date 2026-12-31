@@ -2,7 +2,7 @@
 // CHANGES: [date it happened, case id, what changed, optional label shown instead of "Update"], newest first.
 // LOG: [date, change made to the briefing itself], newest first.
 window.CHECKED="2026-12-31";
-window.STAMP="2026-12-31T13:06";
+window.STAMP="2026-12-31T13:11";
 window.ISSUED="2026-12-30";
 window.CHANGES=[
 ["2026-12-30","maybank-singapore","Authorities say two weaknesses in web banking authentication were exploited, and that the bank has since addressed both."],
@@ -17,7 +17,8 @@ window.CHANGES=[
 ["2026-12-23","shinhan-vietnam","Online banking paused for a second time."]
 ];
 window.LOG=[
-["2026-12-31","Corrected: Maybank Singapore has reimbursed customers, the authorities said on 30 December, so refunds are no longer shown as only promised. Maybank Indonesia said it was not affected by the Singapore incident, not that it was not attacked. Source links for six statements were replaced or added."],
+["2026-12-31","Corrected: that Hong Kong brokers installed the required updates on time is now attributed to The Standard, which reported it. It had been attributed to the regulator."],
+["2026-12-31","Corrected: Maybank Singapore has reimbursed customers, the authorities said on 30 December, so refunds are no longer shown as only promised. The Maybank Indonesia label now says only what the bank said: that the Singapore incident did not affect its systems. Source links for six statements were replaced or added."],
 ["2026-12-31","Every update must now pass an automatic recount, a comparison of repeated figures, a check for outdated facts, and a review for contradictions by AI reviewers who did not write the update."],
 ["2026-12-31","Corrected: Indonesia's financial regulator also asked banks for 24-hour monitoring, and authorities in five markets, not three, have spoken publicly about AI in attacks. The table of action by authorities now shows both."],
 ["2026-12-31","Questions to ask and suggested decisions added to the Overview. Statements about brokers or about one bank no longer appear on the pages of other firms."],
