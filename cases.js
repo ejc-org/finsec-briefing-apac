@@ -2,7 +2,7 @@
 // CHANGES: [date it happened, case id, what changed, optional label shown instead of "Update"], newest first.
 // LOG: [date, change made to the briefing itself], newest first.
 window.CHECKED="2026-12-31";
-window.STAMP="2026-12-31T11:14";
+window.STAMP="2026-12-31T11:16";
 window.ISSUED="2026-12-30";
 window.CHANGES=[
 ["2026-12-30","maybank-singapore","Authorities say two weaknesses in web banking authentication were exploited. The bank has fixed both."],
