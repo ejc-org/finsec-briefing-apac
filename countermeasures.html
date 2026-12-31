@@ -162,7 +162,7 @@ h3,h4,.pw dt,.st b,.pow b,.cst b,.dec b{font-stretch:100%}}
 @media(max-width:1500px) and (min-width:821px){.mx th small{font-size:12px;letter-spacing:-.02em}}
 .mq{display:none}@media(max-width:820px){.mq{display:block;margin:0 0 10px}}
 .ins{margin:12px 0 0;padding-top:8px;border-top:1px solid var(--line);max-width:none;font-size:15px}
-</style></head><body>
+</style><style id="aidcss">@media screen{.aid{position:fixed;left:0;right:0;bottom:0;z-index:6;height:26px;line-height:25px;box-sizing:border-box;margin:0;max-width:none;text-align:center;font-size:12.5px;color:var(--mute);background:var(--bg);border-top:1px solid var(--line);white-space:nowrap}.aid a{color:inherit;text-decoration:underline}body{padding-bottom:26px}}@media screen and (min-width:821px){section{padding-top:8px!important;padding-bottom:0!important}#overview-sum .srcl,#statistics-banks .srcl{margin-top:6px}}@media screen and (min-width:1131px) and (min-height:620px){section.fit{height:calc(100dvh - 82px)}section .sp.fit{height:calc(100dvh - 150px)}}@media print{.aid{display:none}}</style></head><body>
 <nav aria-label="Sections"><div><a href="index.html">&larr; Main briefing</a><a href="#map">Overview</a><a href="#speed">Why speed matters</a><a href="#detail">Countermeasures</a><a href="#attack">By attack</a><a href="#authority">Who may act</a><a href="#decide">Decisions</a><a href="#path">Where to start</a><a href="#limits">About this research</a></div></nav>
 
 
@@ -431,10 +431,10 @@ Q('.pw').forEach((e,i)=>e.insertAdjacentHTML('beforeend',`<p class="pv">${i?a('#
 const only=(q,e)=>Q(q).forEach(x=>x.classList.toggle('on',x==e)),go=()=>{const id=location.hash.slice(1)||'map',e=$(id)||$('map'),sec=e.closest('section')||$('map');only('section',sec);
 [['.pw','p1'],['.pn','evidence'],['.stp','step1']].forEach(([q,d])=>only(q,e.closest(q)||$(d)));
 Q('nav a,.sb a,#mp a,.st a').forEach(x=>{const t=$(x.getAttribute('href').slice(1)),c=t&&(t==sec||t.classList.contains('on')&&t.tagName!='SECTION');c?x.setAttribute('aria-current','true'):x.removeAttribute('aria-current')});
-if(sec.id=='detail'){const m=Q('.pw.on')[0],d=Q('details',m)[0];m.classList.remove('both');d.open=false;if(innerWidth>820){d.open=true;m.classList.add('both');if($('dt').getBoundingClientRect().bottom+scrollY>innerHeight-60){d.open=false;m.classList.remove('both')}}}
+if(sec.id=='detail'){const m=Q('.pw.on')[0],d=Q('details',m)[0];m.classList.remove('both');d.open=false;if(innerWidth>820){d.open=true;m.classList.add('both');if($('dt').getBoundingClientRect().bottom+scrollY>innerHeight-92){d.open=false;m.classList.remove('both')}}}
 const sp=Q('.stp.on')[0],ho=Q('.steps')[0];Q('.stp').forEach(x=>ho.append(x));if(innerWidth<=820)Q('.st a')[+sp.id.slice(4)-1].after(sp);
 if(innerWidth<=820)Q('#attack details')[0].open=true;
 const nv=Q('nav [aria-current]')[0];nv.parentNode.scrollLeft=nv.offsetLeft-60;
 const y=innerWidth<=820&&e.matches('.pw,.stp')?e.getBoundingClientRect().top+scrollY-60:0;scrollTo(0,y);requestAnimationFrame(()=>scrollTo(0,y))};
 root.classList.add('v');addEventListener('hashchange',go);let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(innerWidth>820&&$('detail').classList.contains('on')&&!document.querySelector('.pw.on:not(.both) details[open]'))go()},200)});go();
-}</script></body></html>
+}</script><p class="aid">AI-researched. For corrections, <a href="https://github.com/ejc-org/finsec-briefing-apac/issues" target="_blank" rel="noopener">raise a GitHub issue</a></p></body></html>
