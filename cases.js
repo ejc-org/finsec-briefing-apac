@@ -2,7 +2,7 @@
 // CHANGES: [date it happened, case id, what changed, optional label shown instead of "Update"], newest first.
 // LOG: [date, change made to the briefing itself], newest first.
 window.CHECKED="2026-12-31";
-window.STAMP="2026-12-31T10:29";
+window.STAMP="2026-12-31T11:05";
 window.ISSUED="2026-12-30";
 window.CHANGES=[
 ["2026-12-30","maybank-singapore","Authorities say two weaknesses in web banking authentication were exploited. The bank has fixed both."],
@@ -17,6 +17,7 @@ window.CHANGES=[
 ["2026-12-23","shinhan-vietnam","Online banking paused for a second time."]
 ];
 window.LOG=[
+["2026-12-31","Countermeasures section added. Its grouping, order and suggested limits are our own proposals, and are marked as such."],
 ["2026-12-31","Trend added on how regulators in six markets address the use of AI in cyber defence."],
 ["2026-12-31","Wording made clearer and more neutral in about 30 entries after a language review. No event changed status. Corrections can now be reported on a public page."],
 ["2026-12-31","MoneyMax moved to verified, because a second news outlet carries the disclosure."],
